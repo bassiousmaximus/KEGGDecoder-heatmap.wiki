@@ -28,7 +28,7 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 <details>
 <summary> Predicting metabolic potential with genomic data! </summary>
 <br>
-Explore the contents of the BLAST directory. 
+Understanding the process: Initial files and key steps: 
 <br><br>
 
 to enter the directory, type the following command.
