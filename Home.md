@@ -1,9 +1,11 @@
 # Welcome back to the GCBS 5086 Wikipage
 
-## Business for today *March 11th, 2021*<br />
-i) Command line BLAST<br />
-ii) Phylogenomics<br />
-iii) Comparative genomics<br />
+## Business for today *March 18th, 2021*<br />
+i) Metabolic pathway predictions for Genomes <br />
+ii) Metabolic pathway predictions for Metagenomes/Metatranscriptomes <br />
+iii) Virome analysis using AI <br />
+iv) Bring it all together...
+v) Project data repositories and ideas
 
 All questions regarding this work can be directed to:  
 
