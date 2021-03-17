@@ -4,7 +4,7 @@
 i) Metabolic pathway predictions for Genomes <br />
 ii) Metabolic pathway predictions for Metagenomes/Metatranscriptomes <br />
 iii) Virome analysis using AI <br />
-iv) Bring it all together...
+iv) Bring it all together...<br />
 v) Project data repositories and ideas
 
 All questions regarding this work can be directed to:  
